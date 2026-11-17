@@ -1,0 +1,81 @@
+.crew-scene {
+  width: min(500px, 100%);
+  justify-self: center;
+  overflow: hidden;
+  padding: 24px;
+  border: 1px solid #dceaf2;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 50% 38%, rgba(10, 196, 224, 0.12), transparent 48%),
+    #fff;
+  box-shadow: 0 22px 55px rgba(11, 45, 114, 0.12);
+}
+
+.crew-scene-copy {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.crew-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #f6e7bc;
+  color: #0b2d72;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.crew-scene-copy h2 {
+  margin: 9px 0 2px;
+  color: #0b2d72;
+  font-size: 27px;
+}
+
+.crew-scene-copy p {
+  max-width: 340px;
+  margin: 0 auto;
+  color: #637895;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.crew-spline {
+  height: 320px;
+  margin: 2px -12px 0;
+}
+
+.crew-spline canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.crew-scene-caption {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 13px;
+  border-top: 1px solid #edf1f5;
+}
+
+.crew-scene-caption span {
+  padding: 6px 9px;
+  border-radius: 999px;
+  background: #f1f8fb;
+  color: #315078;
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  .crew-scene {
+    padding: 18px;
+  }
+
+  .crew-spline {
+    height: 250px;
+  }
+}
